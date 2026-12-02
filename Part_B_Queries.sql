@@ -264,3 +264,9 @@ BEGIN
     END LOOP;
 END;
 /
+
+-- Question 5 - JACOB
+SELECT tape_ID, title, year, cost,
+    cost - AVG(cost) OVER()
+    as diff_all
+FROM dvd;
